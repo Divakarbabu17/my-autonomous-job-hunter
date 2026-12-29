@@ -1,0 +1,227 @@
+{
+ "jobs": [
+  {
+   "id": "c7d59014-b918-4c15-ae33-79f5c9f2cf9f",
+   "title": "Full-Stack Engineer (Backend Leaning)",
+   "department": "Engineering & Product",
+   "team": "Agents",
+   "employmentType": "FullTime",
+   "location": "United Kingdom",
+   "shouldDisplayCompensationOnJobPostings": false,
+   "secondaryLocations": [
+    {
+     "location": "Dublin",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Ireland",
+       "addressLocality": "Dublin"
+      }
+     }
+    },
+    {
+     "location": "United States",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "United States"
+      }
+     }
+    },
+    {
+     "location": "New York",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "New York",
+       "addressCountry": "United States",
+       "addressLocality": "New York City"
+      }
+     }
+    },
+    {
+     "location": "Sofia",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Bulgaria",
+       "addressLocality": "Bulgaria"
+      }
+     }
+    },
+    {
+     "location": "Germany",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Germany"
+      }
+     }
+    },
+    {
+     "location": "Portugal",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Portugal"
+      }
+     }
+    },
+    {
+     "location": "Madrid",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Spain",
+       "addressCountry": "Spain",
+       "addressLocality": "Madrid"
+      }
+     }
+    },
+    {
+     "location": "Boston",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "Massachusetts",
+       "addressCountry": "United States",
+       "addressLocality": "Boston"
+      }
+     }
+    },
+    {
+     "location": "Amsterdam",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Netherlands"
+      }
+     }
+    },
+    {
+     "location": "Bulgaria",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Bulgaria"
+      }
+     }
+    }
+   ],
+   "publishedAt": "2026-10-07T19:11:45.370+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "address": {
+    "postalAddress": {
+     "addressCountry": "United Kingdom"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/c7d59014-b918-4c15-ae33-79f5c9f2cf9f",
+   "applyUrl": "https://jobs.ashbyhq.com/ElevenLabs/c7d59014-b918-4c15-ae33-79f5c9f2cf9f/application",
+   "descriptionHtml": "<h2>About ElevenLabs</h2><p style=\"min-height:1.5em\">ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p style=\"min-height:1.5em\">We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.<br /><br />We have expanded from voice into three main platforms:</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.</p></li><li><p style=\"min-height:1.5em\">ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.</p></li><li><p style=\"min-height:1.5em\">ElevenAPI gives developers access to our leading AI audio foundational models.</p></li></ul><p style=\"min-height:1.5em\">Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.</p><p style=\"min-height:1.5em\"></p><h2>How we work</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>High-velocity: </strong>Rapid experimentation, lean autonomous teams, and minimal bureaucracy.</p></li><li><p style=\"min-height:1.5em\"><strong>Impact not job titles: </strong>We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.</p></li><li><p style=\"min-height:1.5em\"><strong>AI first:</strong> We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.</p></li><li><p style=\"min-height:1.5em\"><strong>Excellence everywhere: </strong>Everything we do should match the quality of our AI models.</p></li><li><p style=\"min-height:1.5em\"><strong>Global team: </strong>We prioritize your talent, not your location.</p></li></ul><p style=\"min-height:1.5em\"></p><h2>What we offer</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Innovative culture:</strong> You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.</p></li><li><p style=\"min-height:1.5em\"><strong>Growth paths: </strong>Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.</p></li><li><p style=\"min-height:1.5em\"><strong>Learning &amp; development</strong>: ElevenLabs proactively supports professional development through an annual discretionary stipend.</p></li><li><p style=\"min-height:1.5em\"><strong>Social travel</strong>: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.</p></li><li><p style=\"min-height:1.5em\"><strong>Annual team offsite: </strong>Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún</p></li><li><p style=\"min-height:1.5em\"><strong>Co-working</strong>: If you’re not located near one of our main hubs, we offer a monthly co-working stipend.</p></li></ul><h2><strong>About the role</strong></h2><p style=\"min-height:1.5em\">We are looking for back-end engineers to expand the functionality of our system. There is flexibility in staffing engineers on projects across the company, depending on the project, your specific responsibilities might include:  </p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Building and maintaining our platform on top of our cutting-edge voice models, which are used by millions of users.</p></li><li><p style=\"min-height:1.5em\">Improving our existing products to ensure that they’re intuitive, powerful and make innovative use of our research team’s latest break-throughs. This could involve adding significant functionality, or building integrations with other common consumer/enterprise solutions.</p></li><li><p style=\"min-height:1.5em\">Maintaining and strengthening our internal infrastructure as we scale and grow to ensure that our products remain live, performant and secure.</p></li><li><p style=\"min-height:1.5em\">Collaborating closely with engineers and others from the Frontend, Growth and Sales teams to understand, and design solutions for our customers.</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>Requirements</strong></h2><p style=\"min-height:1.5em\">We do not require any formal experience, certifications, or degrees. Instead, we are seeking enthusiastic software engineers who can showcase solving impressively hard problems with artifacts such as past projects, or GitHub contributions. We do require:</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Expertise in Python.</p></li><li><p style=\"min-height:1.5em\">A strong background in backend development.</p></li><li><p style=\"min-height:1.5em\">Familiarity with common software and system design patterns and infrastructure including APIs, cloud infrastructure tools, storage solutions, data structures etc.</p></li><li><p style=\"min-height:1.5em\">Knowledge about test design and security fundamentals.</p></li><li><p style=\"min-height:1.5em\">Bonus:</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Experience with Kubernetes.</p></li><li><p style=\"min-height:1.5em\">Experience with Stripe or other payment processing providers.</p></li><li><p style=\"min-height:1.5em\">Basics about how AI models work.</p><p style=\"min-height:1.5em\"></p></li></ul></li></ul><",
+   "descriptionPlain": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\n\nWe have expanded from voice into three main platforms:\n\n - ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n\n - ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n\n - ElevenAPI gives developers access to our leading AI audio foundational models.\n\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\n\n\n\n\nHOW WE WORK\n\n - High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n\n - Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n\n - AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n\n - Excellence everywhere: Everything we do should match the quality of our AI models.\n\n - Global team: We prioritize your talent, not your location.\n\n\n\n\nWHAT WE OFFER\n\n - Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n\n - Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n\n - Learning & development: ElevenLabs proactively supports professional development through an annual discretionary stipend.\n\n - Social travel: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n\n - Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n\n - Co-working: If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\n\n\nABOUT THE ROLE\n\nWe are looking for back-end engineers to expand the functionality of our system. There is flexibility in staffing engineers on projects across the company, depending on the project, your specific responsibilities might include:  \n\n - Building and maintaining our platform on top of our cutting-edge voice models, which are used by millions of users.\n\n - Improving our existing products to ensure that they’re intuitive, powerful and make innovative use of our research team’s latest break-throughs. This could involve adding significant functionality, or building integrations with other common consumer/enterprise solutions.\n\n - Maintaining and strengthening our internal infrastructure as we scale and grow to ensure that our products remain live, performant and secure.\n\n - Collaborating closely with engineers and others from the Frontend, Growth and Sales teams to understand, and design solutions for our customers.\n\n\n\n\nREQUIREMENTS\n\nWe do not require any formal experience, certifications, or degrees. Instead, we are seeking enthusiastic software engineers who can showcase solving impressively hard problems with artifacts such as past projects, or GitHub contributions. We do require:\n\n - Expertise in Python.\n\n - A strong background in backend development.\n\n - Familiarity with common software and system design patterns and infrastructure including APIs, cloud infrastructure tools, storage solutions, data structures etc.\n\n - Knowledge about test design and security fundamentals.\n\n - Bonus:\n   \n   - Experience with Kubernetes.\n   \n   - Experience with Stripe or other payment processing providers.\n   \n   - Basics about how AI models work.\n     \n     \n\n\nLOCATION\n\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.\n\n#LI-remote\n\n\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\n\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice https://elevenlabs.io/assets/pdf/candidate-privacy-notice.pdf.",
+   "compensation": {
+    "compensationTierSummary": null,
+    "scrapeableCompensationSalarySummary": null,
+    "compensationTiers": [],
+    "summaryComponents": []
+   }
+  },
+  {
+   "id": "9fbd9227-57e0-4221-9255-1a1d967be8ed",
+   "title": "Research Engineer - Data Infrastructure",
+   "department": "Research & Research Engineering",
+   "team": "Research Engineering",
+   "employmentType": "FullTime",
+   "location": "United Kingdom",
+   "shouldDisplayCompensationOnJobPostings": false,
+   "secondaryLocations": [
+    {
+     "location": "United States",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "United States"
+      }
+     }
+    },
+    {
+     "location": "Poland",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Poland"
+      }
+     }
+    },
+    {
+     "location": "Bulgaria",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "Bulgaria"
+      }
+     }
+    }
+   ],
+   "publishedAt": "2026-10-19T23:14:29.196+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "address": {
+    "postalAddress": {
+     "addressCountry": "United Kingdom"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/9fbd9227-57e0-4221-9255-1a1d967be8ed",
+   "applyUrl": "https://jobs.ashbyhq.com/ElevenLabs/9fbd9227-57e0-4221-9255-1a1d967be8ed/application",
+   "descriptionHtml": "<h2>About ElevenLabs</h2><p style=\"min-height:1.5em\">ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p style=\"min-height:1.5em\">We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.<br /><br />We have expanded from voice into three main platforms:</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.</p></li><li><p style=\"min-height:1.5em\">ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.</p></li><li><p style=\"min-height:1.5em\">ElevenAPI gives developers access to our leading AI audio foundational models.</p></li></ul><p style=\"min-height:1.5em\">Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.</p><p style=\"min-height:1.5em\"></p><h2>How we work</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>High-velocity: </strong>Rapid experimentation, lean autonomous teams, and minimal bureaucracy.</p></li><li><p style=\"min-height:1.5em\"><strong>Impact not job titles: </strong>We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.</p></li><li><p style=\"min-height:1.5em\"><strong>AI first:</strong> We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.</p></li><li><p style=\"min-height:1.5em\"><strong>Excellence everywhere: </strong>Everything we do should match the quality of our AI models.</p></li><li><p style=\"min-height:1.5em\"><strong>Global team: </strong>We prioritize your talent, not your location.</p></li></ul><p style=\"min-height:1.5em\"></p><h2>What we offer</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Innovative culture:</strong> You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.</p></li><li><p style=\"min-height:1.5em\"><strong>Growth paths: </strong>Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.</p></li><li><p style=\"min-height:1.5em\"><strong>Learning &amp; development</strong>: ElevenLabs proactively supports professional development through an annual discretionary stipend.</p></li><li><p style=\"min-height:1.5em\"><strong>Social travel</strong>: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.</p></li><li><p style=\"min-height:1.5em\"><strong>Annual team offsite: </strong>Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún</p></li><li><p style=\"min-height:1.5em\"><strong>Co-working</strong>: If you’re not located near one of our main hubs, we offer a monthly co-working stipend.</p></li></ul><h2>About the role</h2><p style=\"min-height:1.5em\">We are looking for a Research Engineer to join the research team at ElevenLabs, focused on the data infrastructure that powers our frontier AI models. The quality of our models is bounded by the quality and scale of the data behind them, and you will own the systems that make world-class data possible. You will thrive in this role if you enjoy:</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\"> </div><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Building large-scale data pipelines for collecting, processing, filtering, and transforming datasets used to train state-of-the-art models.</p></li><li><p style=\"min-height:1.5em\">Training models used in our data processing pipelines, such as classifiers, quality filters, and labeling models.</p></li><li><p style=\"min-height:1.5em\">Designing data curation strategies such as deduplication, quality scoring, labeling, and augmentation that measurably improve model performance.</p></li><li><p style=\"min-height:1.5em\">Creating tooling and infrastructure that lets researchers explore and train on massive datasets quickly and reliably.</p></li></ul><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\"> </div><h2>Requirements</h2><p style=\"min-height:1.5em\">We do not require any formal certifications or degrees. Instead, we are seeking enthusiastic engineers who can showcase solving impressively hard problems with artifacts such as past projects, designs, or GitHub contributions. Ideally, you bring:</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\"> </div><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Experience building data-intensive systems, ideally in support of machine learning training pipelines.</p></li><li><p style=\"min-height:1.5em\">Strong engineering skills in distributed data processing at scale (e.g., Kubernetes, or custom pipelines over large datasets).</p></li><li><p style=\"min-height:1.5em\">The capacity to autonomously evaluate how data quality, composition, and curation affect model outcomes, and to build the tooling to measure it.</p></li></ul><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\"> </div><p style=\"min-height:1.5em\"><strong>Bonus:</strong> Experience building or operating web crawlers.</p><div style=\"min-height:1.2em;margin-top",
+   "descriptionPlain": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\n\nWe have expanded from voice into three main platforms:\n\n - ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n\n - ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n\n - ElevenAPI gives developers access to our leading AI audio foundational models.\n\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\n\n\n\n\nHOW WE WORK\n\n - High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n\n - Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n\n - AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n\n - Excellence everywhere: Everything we do should match the quality of our AI models.\n\n - Global team: We prioritize your talent, not your location.\n\n\n\n\nWHAT WE OFFER\n\n - Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n\n - Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n\n - Learning & development: ElevenLabs proactively supports professional development through an annual discretionary stipend.\n\n - Social travel: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n\n - Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n\n - Co-working: If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\n\n\nABOUT THE ROLE\n\nWe are looking for a Research Engineer to join the research team at ElevenLabs, focused on the data infrastructure that powers our frontier AI models. The quality of our models is bounded by the quality and scale of the data behind them, and you will own the systems that make world-class data possible. You will thrive in this role if you enjoy:\n\n \n\n - Building large-scale data pipelines for collecting, processing, filtering, and transforming datasets used to train state-of-the-art models.\n\n - Training models used in our data processing pipelines, such as classifiers, quality filters, and labeling models.\n\n - Designing data curation strategies such as deduplication, quality scoring, labeling, and augmentation that measurably improve model performance.\n\n - Creating tooling and infrastructure that lets researchers explore and train on massive datasets quickly and reliably.\n\n \n\n\nREQUIREMENTS\n\nWe do not require any formal certifications or degrees. Instead, we are seeking enthusiastic engineers who can showcase solving impressively hard problems with artifacts such as past projects, designs, or GitHub contributions. Ideally, you bring:\n\n \n\n - Experience building data-intensive systems, ideally in support of machine learning training pipelines.\n\n - Strong engineering skills in distributed data processing at scale (e.g., Kubernetes, or custom pipelines over large datasets).\n\n - The capacity to autonomously evaluate how data quality, composition, and curation affect model outcomes, and to build the tooling to measure it.\n\n \n\nBonus: Experience building or operating web crawlers.\n\n \n\n\nLOCATION\n\nThis role is remote and can be executed globally. If you prefer, you can work from our offices in London, New York, San Francisco, and Warsaw.\n\n \n\n#LI-Remote\n\n\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\n\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice https://elevenlabs.io/assets/pdf/candidate-privacy-notice.pdf.",
+   "compensation": {
+    "compensationTierSummary": null,
+    "scrapeableCompensationSalarySummary": null,
+    "compensationTiers": [],
+    "summaryComponents": []
+   }
+  },
+  {
+   "id": "6c4c57c1-ec72-42ba-af3a-eb7aebbde2e6",
+   "title": "Forward Deployed Engineer - Software Engineer - USA",
+   "department": "Engineering & Product",
+   "team": "Enterprise - Field Engineering",
+   "employmentType": "FullTime",
+   "location": "San Francisco",
+   "shouldDisplayCompensationOnJobPostings": false,
+   "secondaryLocations": [
+    {
+     "location": "United States",
+     "address": {
+      "postalAddress": {
+       "addressCountry": "United States"
+      }
+     }
+    },
+    {
+     "location": "New York",
+     "address": {
+      "postalAddress": {
+       "addressRegion": "New York",
+       "addressCountry": "United States",
+       "addressLocality": "New York City"
+      }
+     }
+    }
+   ],
+   "publishedAt": "2026-10-14T01:20:28.144+00:00",
+   "isListed": true,
+   "isRemote": true,
+   "workplaceType": "Remote",
+   "address": {
+    "postalAddress": {
+     "addressRegion": "California",
+     "addressCountry": "United States",
+     "addressLocality": "San Francisco"
+    }
+   },
+   "jobUrl": "https://jobs.ashbyhq.com/ElevenLabs/6c4c57c1-ec72-42ba-af3a-eb7aebbde2e6",
+   "applyUrl": "https://jobs.ashbyhq.com/ElevenLabs/6c4c57c1-ec72-42ba-af3a-eb7aebbde2e6/application",
+   "descriptionHtml": "<h2>About ElevenLabs</h2><p style=\"min-height:1.5em\">ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p style=\"min-height:1.5em\">We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.<br /><br />We have expanded from voice into three main platforms:</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.</p></li><li><p style=\"min-height:1.5em\">ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.</p></li><li><p style=\"min-height:1.5em\">ElevenAPI gives developers access to our leading AI audio foundational models.</p></li></ul><p style=\"min-height:1.5em\">Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.</p><p style=\"min-height:1.5em\"></p><h2>How we work</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>High-velocity: </strong>Rapid experimentation, lean autonomous teams, and minimal bureaucracy.</p></li><li><p style=\"min-height:1.5em\"><strong>Impact not job titles: </strong>We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.</p></li><li><p style=\"min-height:1.5em\"><strong>AI first:</strong> We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.</p></li><li><p style=\"min-height:1.5em\"><strong>Excellence everywhere: </strong>Everything we do should match the quality of our AI models.</p></li><li><p style=\"min-height:1.5em\"><strong>Global team: </strong>We prioritize your talent, not your location.</p></li></ul><p style=\"min-height:1.5em\"></p><h2>What we offer</h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\"><strong>Innovative culture:</strong> You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.</p></li><li><p style=\"min-height:1.5em\"><strong>Growth paths: </strong>Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.</p></li><li><p style=\"min-height:1.5em\"><strong>Learning &amp; development</strong>: ElevenLabs proactively supports professional development through an annual discretionary stipend.</p></li><li><p style=\"min-height:1.5em\"><strong>Social travel</strong>: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.</p></li><li><p style=\"min-height:1.5em\"><strong>Annual team offsite: </strong>Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún</p></li><li><p style=\"min-height:1.5em\"><strong>Co-working</strong>: If you’re not located near one of our main hubs, we offer a monthly co-working stipend.</p></li></ul><h2><strong>About the role</strong></h2><p style=\"min-height:1.5em\">You’ll use your creativity, problem-solving, and technical expertise to design tailored solutions that make a real impact.</p><p style=\"min-height:1.5em\">Embedded with our most strategic customers, you’ll get a front-row seat to some of our highest-stakes projects. From brainstorming technical architectures and product features to building full-scale integrations, you’ll take full ownership of complex, high-impact challenges—helping clients achieve their goals and push the limits of what’s possible.</p><p style=\"min-height:1.5em\">What you will do:</p><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Take full ownership of end-to-end execution of major projects for our most strategic partners, working hands-on to deliver high-impact solutions.</p></li><li><p style=\"min-height:1.5em\">Collaborate daily with our customer’s engineers and executives teams to ensure the best use of ElevenLabs’ technologies.</p></li><li><p style=\"min-height:1.5em\">Drive real innovation by using your coding and technical skills to solve complex problems, making a real difference for our customers.</p></li></ul><p style=\"min-height:1.5em\"></p><h2><strong>Requirements</strong></h2><ul style=\"min-height:1.5em\"><li><p style=\"min-height:1.5em\">Experience working with customers. It’s ok if you only worked with customers in student clubs or side projects, as long as you are interested in working closely with them on a technical capacity</p></li><li><p style=\"min-height:1.5em\">Proficiency in Python and strong software development knowledge, inclusive of a deep understanding of software development, software architecture, and APIs integration.</p></li><li><p style=\"min-height:1.5em\">Excellent communication and problem-solving skills. Especially in terms of ability to summarize complex technical knowledge and using logic in pursuing optimal solutions.</p><p style=\"min-height:1.5em\"><strong>Location</strong></p><p style=\"min-height:1.5em\">This role is remote-first, so it can be executed from anywhere in the United States. There is a preference for candidates to be based in New York or San Francisco, with the option to work out of our office. Expect regular travel for customer onsites.</p></li></ul><p style=\"min-height:1.5em\">#LI-remote</p><p style=\"min-height:1.5em\"><br />We are",
+   "descriptionPlain": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always.\n\nWe have expanded from voice into three main platforms:\n\n - ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale.\n\n - ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages.\n\n - ElevenAPI gives developers access to our leading AI audio foundational models.\n\nEverything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you.\n\n\n\n\nHOW WE WORK\n\n - High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy.\n\n - Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you.\n\n - AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations.\n\n - Excellence everywhere: Everything we do should match the quality of our AI models.\n\n - Global team: We prioritize your talent, not your location.\n\n\n\n\nWHAT WE OFFER\n\n - Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible.\n\n - Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities.\n\n - Learning & development: ElevenLabs proactively supports professional development through an annual discretionary stipend.\n\n - Social travel: We also provide an annual discretionary stipend to meet up with colleagues each year, however you choose.\n\n - Annual team offsite: Each year, we bring your entire team together in a new location - past offsites have included Croatia, Italy and Cancún\n\n - Co-working: If you’re not located near one of our main hubs, we offer a monthly co-working stipend.\n\n\nABOUT THE ROLE\n\nYou’ll use your creativity, problem-solving, and technical expertise to design tailored solutions that make a real impact.\n\nEmbedded with our most strategic customers, you’ll get a front-row seat to some of our highest-stakes projects. From brainstorming technical architectures and product features to building full-scale integrations, you’ll take full ownership of complex, high-impact challenges—helping clients achieve their goals and push the limits of what’s possible.\n\nWhat you will do:\n\n - Take full ownership of end-to-end execution of major projects for our most strategic partners, working hands-on to deliver high-impact solutions.\n\n - Collaborate daily with our customer’s engineers and executives teams to ensure the best use of ElevenLabs’ technologies.\n\n - Drive real innovation by using your coding and technical skills to solve complex problems, making a real difference for our customers.\n\n\n\n\nREQUIREMENTS\n\n - Experience working with customers. It’s ok if you only worked with customers in student clubs or side projects, as long as you are interested in working closely with them on a technical capacity\n\n - Proficiency in Python and strong software development knowledge, inclusive of a deep understanding of software development, software architecture, and APIs integration.\n\n - Excellent communication and problem-solving skills. Especially in terms of ability to summarize complex technical knowledge and using logic in pursuing optimal solutions.\n   \n   Location\n   \n   This role is remote-first, so it can be executed from anywhere in the United States. There is a preference for candidates to be based in New York or San Francisco, with the option to work out of our office. Expect regular travel for customer onsites.\n\n#LI-remote\n\n\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\n\nTo find out how we use and protect your personal data during the hiring process, please see our Candidate Privacy Notice https://elevenlabs.io/assets/pdf/candidate-privacy-notice.pdf.",
+   "compensation": {
+    "compensationTierSummary": null,
+    "scrapeableCompensationSalarySummary": null,
+    "compensationTiers": [],
+    "summaryComponents": []
+   }
+  }
+ ],
+ "apiVersion": "1"
+}

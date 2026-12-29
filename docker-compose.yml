@@ -1,0 +1,97 @@
+# Autonomous Job Hunter on Docker Desktop (Windows).
+#
+#   docker compose up -d --build
+#
+# Services:
+#   api        FastAPI + agent scheduler           http://localhost:8000
+#   dashboard  Streamlit UI (talks to http://api:8000 on the compose network)
+#                                                  http://localhost:8501
+# Not containerised:
+#   Ollama     runs natively on Windows; reached at host.docker.internal:11434
+#   SQLite     a file in the shared "job_hunter_data" volume (no DB server needed)
+
+name: job-hunter
+
+x-app: &app
+  build: .
+  image: job-hunter:latest
+  env_file:
+    - path: .env
+      required: false          # .env is optional; defaults below make it work without one
+  restart: unless-stopped
+  volumes:
+    - job_hunter_data:/app/data
+  extra_hosts:
+    - "host.docker.internal:host-gateway"   # Docker Desktop provides this; explicit for portability
+  logging:
+    driver: json-file
+    options:
+      max-size: "10m"
+      max-file: "3"
+
+services:
+  api:
+    <<: *app
+    command: ["python", "run.py", "api"]
+    environment:
+      # Container-specific values override anything in .env written for native use.
+      HOST: 0.0.0.0
+      API_PORT: "8000"
+      DATA_DIR: /app/data
+      DATABASE_URL: ""
+      OLLAMA_BASE_URL: ${DOCKER_OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      SEED_DATABASE: ${SEED_DATABASE:-true}
+      BROWSER_CHANNEL: ""        # use the Chromium bundled in the image, whatever .env says
+      HEADLESS: "true"
+      # Account connections: the Naukri/LinkedIn login window opens on your Windows desktop
+      # through WSLg's display (Docker Desktop, WSL 2). Chromium needs a writable HOME.
+      DISPLAY: ":0"
+      HOME: /tmp
+    volumes:
+      - job_hunter_data:/app/data
+      # One-time seed: copied into the volume only if the volume has no database yet.
+      - ./data/database:/seed:ro
+      # WSLg X server socket (Docker Desktop on Windows 11): makes the login window visible.
+      - /run/desktop/mnt/host/wslg/.X11-unix:/tmp/.X11-unix
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      # /api/status does not depend on Ollama, so the API is healthy even while Ollama is down.
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/status', timeout=4).status == 200 else 1)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    # Stop waits for in-flight agent work (lifecycle.stop); CPU inference can take minutes.
+    stop_grace_period: 90s
+    # Chromium crashes on real pages with Docker's default 64 MB /dev/shm.
+    shm_size: "1gb"
+
+  dashboard:
+    <<: *app
+    command:
+      - streamlit
+      - run
+      - app/dashboard/main.py
+      - --server.address=0.0.0.0
+      - --server.port=8501
+      - --server.headless=true
+    environment:
+      DATA_DIR: /app/data
+      DATABASE_URL: ""
+      API_BASE_URL: http://api:8000
+      SEED_DATABASE: "false"     # only the api service seeds the shared volume
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=4).status == 200 else 1)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+volumes:
+  job_hunter_data:

@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+data/database/*.db
+data/logs/*.log
+data/resumes/generated/*
+*.streamlit/
+
+data/backups/
+data/resumes/uploads/
+data/benchmarks/*.json
+
+# Private: never commit (resumes contain contact details; data holds the database,
+# backups, logs, encrypted sessions and the session key)
+resumes/
+data/
+*.db
+session.enc
+session.key
+.env.*
+!.env.example

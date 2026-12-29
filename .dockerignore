@@ -1,0 +1,38 @@
+# Keep the build context small and keep personal data and secrets out of images.
+
+# Secrets / local configuration (passed at runtime via env_file instead)
+.env
+.env.*
+!.env.example
+
+# Personal documents and application data (data lives in a Docker volume)
+resumes/
+data/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Tests and dev tooling are not part of the runtime image
+tests/
+requirements-dev.txt
+
+# Editor / VCS / OS
+.git/
+.gitignore
+.vscode/
+.idea/
+.claude/
+*.streamlit/
+Thumbs.db
+.DS_Store
+
+# Docker files themselves (entrypoint and constraints are copied explicitly)
+Dockerfile
+docker-compose*.yml
+.dockerignore

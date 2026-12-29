@@ -1,0 +1,274 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://jobs.elastic.co/jobs?gh_jid=8501881&gh_jid=8501881",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_optional",
+   "internal_job_id": 3680483,
+   "location": {
+    "name": "Greece"
+   },
+   "metadata": [
+    {
+     "id": 32131013,
+     "name": "Requisition open date",
+     "value": "2026-12-16",
+     "value_type": "date"
+    },
+    {
+     "id": 168141,
+     "name": "Target Remote Countries / States Locations [For Job Wrapping]",
+     "value": [],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 33574685,
+     "name": "Types of Hiring",
+     "value": null,
+     "value_type": "single_select"
+    },
+    {
+     "id": 20164553,
+     "name": "FADV_Account",
+     "value": null,
+     "value_type": "single_select"
+    },
+    {
+     "id": 20164588,
+     "name": "FADV_Package",
+     "value": null,
+     "value_type": "single_select"
+    },
+    {
+     "id": 30595384,
+     "name": "Seniority",
+     "value": "Mid-Senior Level",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8501881,
+   "updated_at": "2026-12-18T14:51:25-05:00",
+   "requisition_id": "R12863",
+   "title": "Backend Software Engineer - Response Ops (Application Experience)",
+   "company_name": "Elastic",
+   "first_published": "2026-12-18T14:51:25-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;Job Title&lt;/h3&gt;\n&lt;p&gt;Response Ops - Backend Software Engineer&lt;/p&gt;\n&lt;h3&gt;Location&lt;/h3&gt;\n&lt;p&gt;Remote: Spain, Portugal, Greece&lt;/p&gt;\n&lt;h3&gt;What is the Role&lt;/h3&gt;\n&lt;p&gt;We&#39;re looking for a Backend Software Engineer to join our Response Ops team within the Platform Applications group. In this role, you&#39;ll develop essential platform features that drive our Alerting and Reporting tools, including the Task Manager, which underpins key functionalities in Kibana. If you have a strong background in NodeJS and TypeScript, along with experience in building scalable systems, we’d love to see how you can contribute to our diverse, globally distributed team.&lt;/p&gt;\n&lt;h3&gt;What You Will Be Doing&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Design and implement robust backend services and libraries using NodeJS and TypeScript.&lt;/li&gt;\n&lt;li&gt;Conduct code reviews to maintain high quality and ensure code is easily maintainable.&lt;/li&gt;\n&lt;li&gt;Troubleshoot and debug issues within the existing codebase while writing and maintaining unit tests to ensure the reliability of the software.&lt;/li&gt;\n&lt;li&gt;Contributing to large, impactful projects that evolve the core infrastructure that underpins Kibana&lt;/li&gt;\n&lt;li&gt;Designing and implementing new APIs and capabilities in Kibana.&lt;/li&gt;\n&lt;li&gt;Solving difficult issues, including performance or concurrency issues, and proposing solutions.&lt;/li&gt;\n&lt;li&gt;Improving operation and observability of Kibana cloud systems.&lt;/li&gt;\n&lt;li&gt;Collaborating in the open with other groups at Elastic, Elastic users, and other supporting open source projects.&lt;/li&gt;\n&lt;li&gt;Making Kibana developers more productive by identifying and developing opportunities for automation, and integrating agentic apps into development workflows.&lt;/li&gt;\n&lt;li&gt;Supporting our support engineers with the harder problems.&lt;/li&gt;\n&lt;li&gt;Owning operational investigations end-to-end, until performance or stability issues are successfully resolved.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;What You Bring&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;ul&gt;\n&lt;li&gt;2+ years with NodeJS&lt;/li&gt;\n&lt;li&gt;2+ years with TypeScript&lt;/li&gt;\n&lt;li&gt;3+ years in backend software development&lt;/li&gt;\n&lt;li&gt;Proficiency in algorithms and data structures.&lt;/li&gt;\n&lt;li&gt;Experience with scalable systems design&lt;/li&gt;\n&lt;li&gt;Proficiency in building backend services using NodeJS&lt;/li&gt;\n&lt;li&gt;Proficiency in building backend services using TypeScript&lt;/li&gt;\n&lt;li&gt;Experience with unit testing frameworks for JavaScript&lt;/li&gt;\n&lt;li&gt;Familiarity with debugging tools for NodeJS applications&lt;/li&gt;\n&lt;li&gt;Experience with RESTful API design and development&lt;/li&gt;\n&lt;li&gt;Knowledge of cloud computing platforms for scalable system deployment&lt;/li&gt;\n&lt;li&gt;Experience using Git for version control&lt;/li&gt;\n&lt;li&gt;Knowledge of containerization technologies like Docker&lt;/li&gt;\n&lt;li&gt;Familiarity with CI/CD tools for automated deployments&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;Compensation for this role is in the form of base salary.&amp;nbsp; This role does not have a variable compensation component.&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;At Elastic, our compensation philosophy aims to provide fair, competitive and transparent remuneration. Salary ranges are established based on a combination of external market benchmarks, internal pay equity considerations, and the responsibilities and complexity associated with each role. This approach helps ensure consistency across comparable roles while remaining competitive within the relevant labour markets.&lt;/p&gt;\n&lt;p&gt;The final compensation offered within the applicable range will be determined based on several objective factors, including relevant professional experience, level of skills and expertise, alignment with the role requirements, and the overall scope and complexity of the position.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;The typical starting salary range for this role is:&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;€50.900&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;€80.500 EUR&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;h2&gt;&lt;strong&gt;Additional Information - We Take Care of Our People&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;As a distributed company, diversity drives our identity. Whether you’re looking to launch a new career or grow an existing one, Elastic is the type of company where you can balance great work with great life. Your age is only a number. It doesn’t matter if you’re just out of college or your children are; we need you for what you can do.&lt;/p&gt;\n&lt;p&gt;We strive to have parity of benefits across regions and while regulations differ from place to place, we believe taking care of our people is the right thing to do.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Competitive pay based on the work you do here and not your pre",
+   "departments": [
+    {
+     "id": 53786,
+     "name": "Platform - Application Experience",
+     "child_ids": [],
+     "parent_id": 83403
+    }
+   ],
+   "offices": [
+    {
+     "id": 80199,
+     "name": "Italy",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 80176
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": "http://app.greenhouse.io/ai_opt_out_request/job_post/8501881/ai_opt_out"
+  },
+  {
+   "absolute_url": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_optional",
+   "internal_job_id": 3680483,
+   "location": {
+    "name": "Portugal"
+   },
+   "metadata": [
+    {
+     "id": 32131013,
+     "name": "Requisition open date",
+     "value": "2026-12-16",
+     "value_type": "date"
+    },
+    {
+     "id": 168141,
+     "name": "Target Remote Countries / States Locations [For Job Wrapping]",
+     "value": [],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 33574685,
+     "name": "Types of Hiring",
+     "value": null,
+     "value_type": "single_select"
+    },
+    {
+     "id": 20164553,
+     "name": "FADV_Account",
+     "value": null,
+     "value_type": "single_select"
+    },
+    {
+     "id": 20164588,
+     "name": "FADV_Package",
+     "value": null,
+     "value_type": "single_select"
+    },
+    {
+     "id": 30595384,
+     "name": "Seniority",
+     "value": "Mid-Senior Level",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8501880,
+   "updated_at": "2026-12-18T14:51:23-05:00",
+   "requisition_id": "R12863",
+   "title": "Backend Software Engineer - Response Ops (Application Experience)",
+   "company_name": "Elastic",
+   "first_published": "2026-12-18T14:51:23-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;Job Title&lt;/h3&gt;\n&lt;p&gt;Response Ops - Backend Software Engineer&lt;/p&gt;\n&lt;h3&gt;Location&lt;/h3&gt;\n&lt;p&gt;Remote: Spain, Portugal, Greece&lt;/p&gt;\n&lt;h3&gt;What is the Role&lt;/h3&gt;\n&lt;p&gt;We&#39;re looking for a Backend Software Engineer to join our Response Ops team within the Platform Applications group. In this role, you&#39;ll develop essential platform features that drive our Alerting and Reporting tools, including the Task Manager, which underpins key functionalities in Kibana. If you have a strong background in NodeJS and TypeScript, along with experience in building scalable systems, we’d love to see how you can contribute to our diverse, globally distributed team.&lt;/p&gt;\n&lt;h3&gt;What You Will Be Doing&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Design and implement robust backend services and libraries using NodeJS and TypeScript.&lt;/li&gt;\n&lt;li&gt;Conduct code reviews to maintain high quality and ensure code is easily maintainable.&lt;/li&gt;\n&lt;li&gt;Troubleshoot and debug issues within the existing codebase while writing and maintaining unit tests to ensure the reliability of the software.&lt;/li&gt;\n&lt;li&gt;Contributing to large, impactful projects that evolve the core infrastructure that underpins Kibana&lt;/li&gt;\n&lt;li&gt;Designing and implementing new APIs and capabilities in Kibana.&lt;/li&gt;\n&lt;li&gt;Solving difficult issues, including performance or concurrency issues, and proposing solutions.&lt;/li&gt;\n&lt;li&gt;Improving operation and observability of Kibana cloud systems.&lt;/li&gt;\n&lt;li&gt;Collaborating in the open with other groups at Elastic, Elastic users, and other supporting open source projects.&lt;/li&gt;\n&lt;li&gt;Making Kibana developers more productive by identifying and developing opportunities for automation, and integrating agentic apps into development workflows.&lt;/li&gt;\n&lt;li&gt;Supporting our support engineers with the harder problems.&lt;/li&gt;\n&lt;li&gt;Owning operational investigations end-to-end, until performance or stability issues are successfully resolved.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;What You Bring&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;\n&lt;ul&gt;\n&lt;li&gt;2+ years with NodeJS&lt;/li&gt;\n&lt;li&gt;2+ years with TypeScript&lt;/li&gt;\n&lt;li&gt;3+ years in backend software development&lt;/li&gt;\n&lt;li&gt;Proficiency in algorithms and data structures.&lt;/li&gt;\n&lt;li&gt;Experience with scalable systems design&lt;/li&gt;\n&lt;li&gt;Proficiency in building backend services using NodeJS&lt;/li&gt;\n&lt;li&gt;Proficiency in building backend services using TypeScript&lt;/li&gt;\n&lt;li&gt;Experience with unit testing frameworks for JavaScript&lt;/li&gt;\n&lt;li&gt;Familiarity with debugging tools for NodeJS applications&lt;/li&gt;\n&lt;li&gt;Experience with RESTful API design and development&lt;/li&gt;\n&lt;li&gt;Knowledge of cloud computing platforms for scalable system deployment&lt;/li&gt;\n&lt;li&gt;Experience using Git for version control&lt;/li&gt;\n&lt;li&gt;Knowledge of containerization technologies like Docker&lt;/li&gt;\n&lt;li&gt;Familiarity with CI/CD tools for automated deployments&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;Compensation for this role is in the form of base salary.&amp;nbsp; This role does not have a variable compensation component.&amp;nbsp;&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;At Elastic, our compensation philosophy aims to provide fair, competitive and transparent remuneration. Salary ranges are established based on a combination of external market benchmarks, internal pay equity considerations, and the responsibilities and complexity associated with each role. This approach helps ensure consistency across comparable roles while remaining competitive within the relevant labour markets.&lt;/p&gt;\n&lt;p&gt;The final compensation offered within the applicable range will be determined based on several objective factors, including relevant professional experience, level of skills and expertise, alignment with the role requirements, and the overall scope and complexity of the position.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;The typical starting salary range for this role is:&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;€46.500&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;€73.600 EUR&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;h2&gt;&lt;strong&gt;Additional Information - We Take Care of Our People&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;As a distributed company, diversity drives our identity. Whether you’re looking to launch a new career or grow an existing one, Elastic is the type of company where you can balance great work with great life. Your age is only a number. It doesn’t matter if you’re just out of college or your children are; we need you for what you can do.&lt;/p&gt;\n&lt;p&gt;We strive to have parity of benefits across regions and while regulations differ from place to place, we believe taking care of our people is the right thing to do.&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Competitive pay based on the work you do here and not your pre",
+   "departments": [
+    {
+     "id": 53786,
+     "name": "Platform - Application Experience",
+     "child_ids": [],
+     "parent_id": 83403
+    }
+   ],
+   "offices": [
+    {
+     "id": 80199,
+     "name": "Italy",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 80176
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": "http://app.greenhouse.io/ai_opt_out_request/job_post/8501880/ai_opt_out"
+  },
+  {
+   "absolute_url": "https://jobs.elastic.co/jobs?gh_jid=8429707&gh_jid=8429707",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_optional",
+   "internal_job_id": 3641230,
+   "location": {
+    "name": "United States"
+   },
+   "metadata": [
+    {
+     "id": 32131013,
+     "name": "Requisition open date",
+     "value": "2026-11-30",
+     "value_type": "date"
+    },
+    {
+     "id": 168141,
+     "name": "Target Remote Countries / States Locations [For Job Wrapping]",
+     "value": [],
+     "value_type": "multi_select"
+    },
+    {
+     "id": 33574685,
+     "name": "Types of Hiring",
+     "value": null,
+     "value_type": "single_select"
+    },
+    {
+     "id": 20164553,
+     "name": "FADV_Account",
+     "value": null,
+     "value_type": "single_select"
+    },
+    {
+     "id": 20164588,
+     "name": "FADV_Package",
+     "value": null,
+     "value_type": "single_select"
+    },
+    {
+     "id": 30595384,
+     "name": "Seniority",
+     "value": "Director",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8429707,
+   "updated_at": "2026-12-08T14:44:03-05:00",
+   "requisition_id": "R12815",
+   "title": "Area Vice President, SLED",
+   "company_name": "Elastic",
+   "first_published": "2026-12-02T12:29:15-05:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data — securing and protecting private information more effectively — Elastic’s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.&lt;/p&gt;&lt;/div&gt;&lt;p data-path-to-node=&quot;1&quot;&gt;Elastic, the Search AI Company, enables organizations to find real-time answers at scale using all their data. Built on a single, unified platform for &lt;strong data-path-to-node=&quot;1&quot; data-index-in-node=&quot;165&quot;&gt;Search, Observability, and Security&lt;/strong&gt;, our solutions help public-sector agencies modernize citizen services, protect critical infrastructure against cyber threats, and monitor complex hybrid-cloud environments.&lt;/p&gt;\n&lt;p data-path-to-node=&quot;2&quot;&gt;We are looking for an accomplished Area Vice President (AVP) to lead our U.S. State, Local, and Education (SLED) sales organization. In this role, you will own the regional go-to-market strategy, scale a high-performing team of enterprise account executives, and drive net-new customer acquisition and expansion across state agencies, municipalities, K–12 school districts, and higher education institutions.&lt;/p&gt;\n&lt;p data-path-to-node=&quot;3&quot;&gt;&lt;strong data-path-to-node=&quot;3&quot; data-index-in-node=&quot;0&quot;&gt;What You Will Do&lt;/strong&gt;&lt;/p&gt;\n&lt;ul data-path-to-node=&quot;4&quot;&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;4,0,0&quot;&gt;&lt;strong data-path-to-node=&quot;4,0,0&quot; data-index-in-node=&quot;0&quot;&gt;Revenue &amp;amp; Territory Strategy:&lt;/strong&gt; Own and exceed regional annual recurring revenue (ARR) targets through disciplined forecasting, territory segmentation, capacity planning, and compensation alignment.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;4,1,0&quot;&gt;&lt;strong data-path-to-node=&quot;4,1,0&quot; data-index-in-node=&quot;0&quot;&gt;Team Leadership &amp;amp; Coaching:&lt;/strong&gt; Recruit, mentor, and retain top-tier SLED sales talent, fostering a culture of accountability, transparency, and operational rigor around Elastic’s sales methodology.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;4,2,0&quot;&gt;&lt;strong data-path-to-node=&quot;4,2,0&quot; data-index-in-node=&quot;0&quot;&gt;Deal Execution &amp;amp; Executive Sponsorship:&lt;/strong&gt; Actively engage in complex, multi-year enterprise deals—working alongside reps in the field to navigate public-sector procurement cycles, RFP/RFI responses, and executive negotiations.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;4,3,0&quot;&gt;&lt;strong data-path-to-node=&quot;4,3,0&quot; data-index-in-node=&quot;0&quot;&gt;Public-Sector Ecosystem &amp;amp; Channels:&lt;/strong&gt; Leverage and expand partnerships with key public-sector resellers, distributors, system integrators (SIs), and cooperative purchasing vehicles (such as NASPO ValuePoint and state master contracts).&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;4,4,0&quot;&gt;&lt;strong data-path-to-node=&quot;4,4,0&quot; data-index-in-node=&quot;0&quot;&gt;Open-Source to Enterprise Conversion:&lt;/strong&gt; Capitalize on Elastic’s strong open-source footprint across government and university IT teams to convert self-managed deployments into enterprise Elastic Cloud and platform subscriptions.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;4,5,0&quot;&gt;&lt;strong data-path-to-node=&quot;4,5,0&quot; data-index-in-node=&quot;0&quot;&gt;Cross-Functional Alignment:&lt;/strong&gt; Partner closely with Solutions Architecture, Marketing, Customer Success, and Legal/Compliance teams to ensure seamless delivery and long-term customer value.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p data-path-to-node=&quot;5&quot;&gt;&lt;strong data-path-to-node=&quot;5&quot; data-index-in-node=&quot;0&quot;&gt;What You Bring&lt;/strong&gt;&lt;/p&gt;\n&lt;ul data-path-to-node=&quot;6&quot;&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;6,0,0&quot;&gt;&lt;strong data-path-to-node=&quot;6,0,0&quot; data-index-in-node=&quot;0&quot;&gt;Proven SLED Sales Leadership:&lt;/strong&gt; 8+ years of enterprise software/SaaS sales experience, including 4+ years directly leading and scaling SLED sales teams with a verifiable track record of exceeding multi-million-dollar quotas.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;6,1,0&quot;&gt;&lt;strong data-path-to-node=&quot;6,1,0&quot; data-index-in-node=&quot;0&quot;&gt;Public-Sector Procurement Mastery:&lt;/strong&gt; Deep familiarity with state and local budgeting cycles, cooperative contract vehicles, channel-led fulfillment, and compliance requirements (e.g., FedRAMP/StateRAMP).&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;6,2,0&quot;&gt;&lt;strong data-path-to-node=&quot;6,2,0&quot; data-index-in-node=&quot;0&quot;&gt;Executive Presence:&lt;/strong&gt; Established relationships with state CIOs, CISOs, agency directors, and higher-education IT leaders, with the credibility to advise on mission-critical security, data, and AI initiatives.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;6,3,0&quot;&gt;&lt;strong data-path-to-node=&quot;6,3,0&quot; data-index-in-node=&quot;0&quot;&gt;Technical &amp;amp; Value-Selling Acumen:&lt;/strong&gt; Ability to grasp and articulate the value of Search, Observability, and Security platforms in hybrid and multi-cloud environments.&lt;/p&gt;\n&lt;/li&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;6,4,",
+   "departments": [
+    {
+     "id": 220466,
+     "name": "Sales - Public Sector - SLED",
+     "child_ids": [],
+     "parent_id": 29951
+    }
+   ],
+   "offices": [
+    {
+     "id": 73204,
+     "name": "United States",
+     "location": null,
+     "child_ids": [
+      51927,
+      69277,
+      85933,
+      87403,
+      20729,
+      20746,
+      20743,
+      44935,
+      44931,
+      44937,
+      44936
+     ],
+     "parent_id": 79984
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": "http://app.greenhouse.io/ai_opt_out_request/job_post/8429707/ai_opt_out"
+  }
+ ],
+ "meta": {
+  "total": 3
+ }
+}
